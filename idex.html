@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Medical English Lab</title>
+<meta name="claude:search" content="Interactive English vocabulary worksheet about health, medicine and illnesses for B1+ learners. Eight exercises: matching, diagnosis, gap fill, myth or fact, confusing words, dialogues, a scored quiz and writing tasks. Pastel Telegram-style wallpaper with medical doodles; similar to a Duolingo-style language app.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--ink:#3a3552;--cr:#fff8ee;--lv:#d9cdf7;--mt:#bfead7;--bb:#c5e1f9}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;font:16px/1.5 Nunito,system-ui,sans-serif;color:var(--ink);background:#fdf3ea}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:#fff8ee;z-index:10}
+h1,h2,h3,.btn,.nv,.logo{font-family:Fredoka,Nunito,system-ui,sans-serif}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:#fff8eef2;backdrop-filter:blur(8px);padding:8px 12px 6px;box-shadow:0 4px 16px #0002;border-radius:0 0 22px 22px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.logo{font-weight:600;font-size:17px}.chip2{background:#ffe08a;border-radius:999px;padding:2px 12px;font-weight:700}
+.pbar{height:12px;background:#eee8fa;border-radius:9px;overflow:hidden;margin:6px 0 2px}
+.pbar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#ff9fbf,#9b87e8,#6fd3b0);transition:width .5s}
+small{opacity:.7}
+nav{display:flex;gap:6px;overflow-x:auto;padding:6px 0}
+.nv{border:0;border-radius:999px;padding:5px 12px;background:var(--lv);color:var(--ink);font-weight:600;font-size:14px;cursor:pointer;transition:.2s;white-space:nowrap}
+.nv:hover{transform:translateY(-2px)}.nv.on{background:#9b87e8;color:#fff}.nv.dn::after{content:" ✓"}
+main{max-width:860px;margin:0 auto;padding:6px 12px 40px}
+.card{background:#fffffff2;border-radius:26px;padding:20px;margin:14px 0;box-shadow:0 8px 24px #6a5acd22}
+.in{animation:in .4s}@keyframes in{from{opacity:0;transform:translateY(14px)}}
+h2{margin:0 0 4px}.sub{opacity:.8;margin:0 0 10px}
+.btn{border:0;border-radius:999px;padding:9px 16px;font-weight:600;font-size:15px;background:var(--mt);color:var(--ink);cursor:pointer;transition:.2s;margin:6px 6px 0 0}
+.btn:hover{transform:translateY(-2px);box-shadow:0 4px 10px #0002}.btn.p{background:#ffb3cc}.btn.l{background:var(--lv)}.btn.b{background:var(--bb)}
+.opt{display:block;width:100%;text-align:left;border:2px solid #ece6fa;background:#fff;border-radius:16px;padding:9px 13px;margin:6px 0;font:inherit;color:var(--ink);cursor:pointer;transition:.2s}
+.opt:hover:not(:disabled){background:var(--cr);border-color:#cbbcf5;transform:translateX(3px)}.opt:disabled{cursor:default}
+.opt.sel{outline:3px solid #9b87e8}
+.ok{background:#c8f3d8!important;border-color:#4cc17d!important}.no{background:#ffd3d6!important;border-color:#ee6b78!important}.fade{opacity:.35}
+.exp{background:var(--cr);border-radius:14px;padding:8px 12px;margin-top:6px;font-size:15px}
+.q{border-bottom:1px dashed #e4dcf5;padding:10px 0}
+.mg{display:grid;grid-template-columns:1fr 1fr;gap:10px}.mg .opt{font-size:14px}
+.bank{display:flex;flex-wrap:wrap;gap:6px;background:var(--cr);padding:10px;border-radius:18px}
+.chip{border:0;border-radius:999px;padding:6px 13px;background:var(--bb);font:inherit;font-weight:700;color:var(--ink);cursor:pointer;transition:.2s}
+.chip:hover{transform:scale(1.07)}.chip.used{opacity:.3}
+.gap{display:inline-block;min-width:96px;border-bottom:3px solid #b9a8f0;text-align:center;cursor:pointer;padding:0 6px;border-radius:8px;font-weight:700}.gap.sel{background:#e9e1ff}
+.line{padding:5px 0}select{font:inherit;border-radius:12px;border:2px solid #cbbcf5;padding:2px 4px;background:#fff;color:var(--ink);max-width:100%}
+textarea{width:100%;min-height:90px;border:2px solid #ece6fa;border-radius:16px;padding:10px;font:inherit;color:var(--ink);background:#fff}
+.hero{text-align:center}.hero h1{font-size:clamp(28px,7vw,46px);margin:8px 0 0}.hero .e{font-size:64px;display:inline-block;animation:fl 3s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-10px) rotate(6deg)}}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:14px}
+.tile{border:0;border-radius:22px;padding:16px;text-align:left;cursor:pointer;font:inherit;color:var(--ink);transition:.25s}.tile:hover{transform:translateY(-4px) rotate(-1deg);box-shadow:0 10px 20px #0002}.tile b{display:block;font-family:Fredoka,sans-serif;font-size:17px}
+.big{font-size:70px}.fin{text-align:center}
+.boom{position:fixed;bottom:0;font-size:28px;animation:up 1.6s forwards;pointer-events:none;z-index:20}@keyframes up{to{transform:translateY(-75vh) rotate(40deg);opacity:0}}
+.bar2{height:10px;background:#eee8fa;border-radius:9px;overflow:hidden;flex:1}.bar2 i{display:block;height:100%;background:#9b87e8}
+.row{display:flex;align-items:center;gap:8px;margin:6px 0}.row span{width:200px}
+@media(max-width:560px){.row span{width:110px;font-size:13px}.logo{font-size:14px}}
+</style></head><body>
+<header><div class="top"><b class="logo">🩺 MEDICAL ENGLISH LAB</b><span class="chip2" id="pts"></span></div>
+<div class="pbar"><i id="pb"></i></div><small id="pt"></small><nav id="nv"></nav></header>
+<main id="m"></main>
+<script>
+const $=s=>document.querySelector(s),sh=a=>[...a].sort(()=>Math.random()-.5),S={},MX={1:100,2:100,3:120,4:80,5:100,6:170,7:150};
+for(let n=1;n<=8;n++)S[n]={s:0,d:0};
+let cur={},view=0;
+const TT=[['Match the Meaning','🔗','Click a word, then click its definition. Match all 10, then check your answers.'],['What’s the Diagnosis?','🩺','Read each patient’s description and choose the correct illness.'],['Fill in the Gaps','💊','Click a gap, then a word from the word bank. Beware: there are extra words!'],['Medical Myth or Fact?','🧠','Is each statement a fact or a myth? Read the explanation after you answer.'],['Choose the Correct Word','🎯','Choose the best answer. Watch out for words that look or sound similar!'],['Complete the Conversation','💬','Choose the right expression from the drop-down list to complete each dialogue.'],['Medical Vocabulary Challenge','🏆','15 mixed questions, 10 points each. Can you reach Expert level?'],['Real-Life Situations','✍️','Write your own answer, then compare it with a model answer. Open answers are not marked automatically.']];
+const lvl=p=>p>=90?['🏆','Medical Vocabulary Expert']:p>=75?['🌟','Health Vocabulary Pro']:p>=60?['💊','Medical Vocabulary Explorer']:['🌱','Keep Practising!'];
+const tot=()=>Object.values(S).reduce((a,x)=>a+x.s,0),dn=()=>Object.values(S).filter(x=>x.d).length;
+function boom(){for(let i=0;i<10;i++){const e=document.createElement('span');e.className='boom';e.textContent=['💊','🌟','💚','🩺','✨','💖'][i%6];e.style.left=Math.random()*92+'vw';e.style.animationDelay=Math.random()*.4+'s';document.body.appendChild(e);setTimeout(()=>e.remove(),2200)}}
+function upd(){$('#pts').textContent='⭐ '+tot()+' pts';$('#pb').style.width=dn()/8*100+'%';$('#pt').textContent=dn()+' of 8 activities completed';document.querySelectorAll('.nv').forEach(b=>{const n=b.dataset.n;b.classList.toggle('dn',!!(S[n]&&S[n].d));b.classList.toggle('on',n==view)})}
+function fin(n){if(!S[n].d)return'';const p=S[n].s/MX[n];return `<div class="exp"><b>${p>=.9?'🏆 Fantastic!':p>=.7?'🌟 Great job!':p>=.5?'💊 Good effort!':'🌱 Keep practising — try again!'}</b> You have <b>${S[n].s}/${MX[n]}</b> points here. <button class="btn p" onclick="go(${n+1})">${n<8?'Next exercise →':'See my results →'}</button></div>`}
+function go(n){view=n;scrollTo(0,0);const m=$('#m');
+ if(n==0){m.innerHTML=`<div class="card hero in"><div class="e">🩺</div><h1>MEDICAL ENGLISH LAB 🩺</h1><p style="font-size:19px"><b>Learn it. Practise it. Remember it.</b></p><p>Health, medicine and illnesses — 8 interactive activities for B1+ learners. Earn points, fill the progress bar and unlock your final achievement!</p><div style="font-size:34px;letter-spacing:8px">💊🌡️💉🩹🦠</div><button class="btn p" onclick="go(1)" style="font-size:18px;padding:12px 26px">Start learning →</button></div><div class="grid">`+TT.map((t,i)=>`<button class="tile" style="background:hsl(${i*45+330} 80% 90%)" onclick="go(${i+1})"><span style="font-size:30px">${t[1]}</span><b>${i+1}. ${t[0]}</b></button>`).join('')+'</div>'}
+ else if(n==9)results();
+ else{const t=TT[n-1];m.innerHTML=`<div class="card in"><h2>${t[1]} Exercise ${n}: ${t[0]}</h2><p class="sub">${t[2]}</p><div id="c"></div></div>`;[0,ex1,ex2,ex3,ex4,ex5,ex6,ex7,ex8][n]()}
+ upd()}
+function results(){const p=tot()/820*100,[e,t]=lvl(p);
+ $('#m').innerHTML=`<div class="card fin in"><div class="big">${e}</div><h2>${t}</h2><p style="font-size:20px">Total: <b>${tot()} / 820</b> points (${Math.round(p)}%)</p><p>${dn()==8?'🎉 You completed the whole worksheet!':'Finish all 8 activities to complete your journey.'}</p>`+TT.slice(0,7).map((x,i)=>`<div class="row"><span>${x[1]} ${i+1}. ${x[0]}</span><div class="bar2"><i style="width:${S[i+1].s/MX[i+1]*100}%"></i></div><b>${S[i+1].s}/${MX[i+1]}</b></div>`).join('')+`<div class="row"><span>✍️ 8. Real-Life Situations</span><b>${S[8].d?'Completed ✓':'Not finished'}</b></div><button class="btn p" onclick="restart()">🔄 Restart Worksheet</button></div>`;if(dn()==8)boom()}
+function restart(){for(let n=1;n<=8;n++)S[n]={s:0,d:0};go(0)}
+$('#nv').innerHTML=['🏠',1,2,3,4,5,6,7,8,'🏆'].map((x,i)=>`<button class="nv" data-n="${i}" onclick="go(${i})">${x}</button>`).join('');
+
+/* generic multiple-choice engine: items = [question, options, answerIndex, explanation] */
+function mcq(n,items,o={}){
+ const A=[],H={};let i=0,show=0,end=0;S[n]={s:0,d:0};upd();const L=items.length-1;
+ const draw=()=>{
+  if(o.seq&&end){const pc=S[n].s/MX[n]*100,[e,t]=lvl(pc);$('#c').innerHTML=`<div class="fin"><div class="big">${e}</div><h3>${t}</h3><p>You scored <b>${S[n].s}/${MX[n]}</b> points (${Math.round(pc)}%).</p><button class="btn p" onclick="go(7)">Play again</button><button class="btn b" onclick="go(8)">Next exercise →</button></div>`;return}
+  const idx=o.seq?[i]:items.map((_,k)=>k);let h='';
+  if(o.seq)h+=`<div class="sub">Question ${i+1} of ${items.length} · ⭐ ${S[n].s} pts</div><div class="pbar"><i style="width:${(i+(A[i]!=null))/items.length*100}%"></i></div>`;
+  idx.forEach(k=>{const[q,op,a,e]=items[k],x=A[k];
+   h+=`<div class="q"><p><b>${k+1}.</b> ${q}</p>`+op.map((t,j)=>{const c=x!=null?(j==a?'ok':j==x?'no':''):show&&j==a?'ok':H[k]==j?'fade':'';return `<button class="opt ${c}" ${x!=null||H[k]==j?'disabled':''} onclick="cur.pick(${k},${j})">${t}</button>`}).join('')
+   +(x==null&&!show?(H[k]==null?`<button class="btn l" onclick="cur.hint(${k})">💡 Show Hint</button>`:''):`<div class="exp">${x==null?'💡':x==a?'✅ Correct!':'❌ Not quite.'} ${e}</div>`)+'</div>'});
+  if(o.seq){if(A[i]!=null)h+=`<button class="btn p" onclick="cur.next()">${i<L?'Next question →':'Finish 🏁'}</button>`}
+  else h+=`<button class="btn b" onclick="cur.show()">Show Correct Answers</button><button class="btn" onclick="go(${n})">🔄 Restart exercise</button>`+fin(n);
+  $('#c').innerHTML=h};
+ cur={pick(k,j){if(A[k]!=null)return;A[k]=j;if(j==items[k][2]){S[n].s+=10;boom()}if(A.filter(v=>v!=null).length==items.length)S[n].d=1;upd();draw()},
+  hint(k){const w=items[k][1].map((_,j)=>j).filter(j=>j!=items[k][2]);H[k]=w[Math.floor(Math.random()*w.length)];draw()},
+  show(){show=1;S[n].d=1;upd();draw()},next(){if(i<L)i++;else end=1;draw()}};
+ draw()}
+
+/* 1 MATCH */
+const D1=[['migraine','a severe headache, often with sensitivity to light and nausea'],['asthma','a condition that makes breathing difficult because the airways become narrow'],['influenza (flu)','a viral illness with sudden high fever, aching muscles and extreme tiredness'],['chickenpox','an itchy rash of small blisters, common in young children'],['common cold','a mild infection that causes a runny nose, sneezing and a sore throat'],['depression','a mental health condition with long-lasting sadness and loss of interest in life'],['COVID-19','an infectious disease caused by a coronavirus that began spreading in 2019'],['allergy','a reaction of the immune system to something harmless, such as pollen or nuts'],['acne','spots on the face and back caused by blocked skin pores'],['eczema','a skin condition with dry, red, very itchy patches']];
+function ex1(){const T=D1,ord=sh(T.map((_,i)=>i));let m={},sel=null,chk=0;S[1]={s:0,d:0};upd();
+ const col=i=>`background:hsl(${i*36} 85% 88%)`;
+ const draw=()=>{const inv={};Object.entries(m).forEach(([t,d])=>inv[d]=+t);
+  $('#c').innerHTML=`<div class="mg"><div>`+T.map((t,i)=>`<button class="opt ${sel===i?'sel':''} ${chk&&m[i]!=null?(m[i]==i?'ok':'no'):''}" style="${m[i]!=null?col(i):''}" onclick="cur.t(${i})"><b>${t[0]}</b></button>`).join('')+`</div><div>`+ord.map(d=>`<button class="opt ${chk&&inv[d]!=null?(inv[d]==d?'ok':'no'):''}" style="${inv[d]!=null?col(inv[d]):''}" onclick="cur.d(${d})">${T[d][1]}</button>`).join('')+`</div></div><button class="btn" onclick="cur.check()">Check Answers</button><button class="btn b" onclick="cur.retry()">Try Again</button><button class="btn l" onclick="cur.show()">Show Correct Answers</button><button class="btn p" onclick="go(1)">🔄 Restart</button><p id="msg"></p>`+fin(1)};
+ cur={t(i){if(!chk){sel=i;draw()}},d(d){if(sel==null||chk)return;for(const t in m)if(m[t]==d)delete m[t];m[sel]=d;sel=null;draw()},
+  check(){if(Object.keys(m).length<10){$('#msg').textContent='Please match all 10 words first 🙂';return}chk=1;const c=T.filter((_,i)=>m[i]==i).length;S[1].s=c*10;S[1].d=1;if(c==10)boom();upd();draw()},
+  retry(){for(const t in m)if(m[t]!=t)delete m[t];chk=0;sel=null;draw()},show(){T.forEach((_,i)=>m[i]=i);chk=1;S[1].d=1;upd();draw()}};draw()}
+
+/* 2 DIAGNOSIS */
+function ex2(){mcq(2,[
+['“I’ve had a terrible headache for hours. Bright lights make it worse, and I feel nauseous.”',['Asthma','Migraine','Eczema','Chickenpox'],1,'A migraine is much more than a headache: light sensitivity and nausea are typical.'],
+['“Every time I run for the bus, my chest feels tight and I hear a whistling sound when I breathe.”',['Common cold','Acne','Asthma','Depression'],2,'Asthma narrows the airways, which causes wheezing and a tight chest.'],
+['“My seven-year-old has itchy red spots with little blisters all over his body, and a mild fever.”',['Influenza','Chickenpox','Eczema','Allergy'],1,'Itchy blisters and a mild fever are classic signs of chickenpox.'],
+['“I’ve got a runny nose, a sore throat and I keep sneezing, but I don’t feel too bad.”',['Common cold','Influenza','Asthma','Migraine'],0,'A cold is usually mild. Flu is more sudden and more severe.'],
+['“It started suddenly: a high fever, aching muscles and chills. I’m too exhausted to get out of bed.”',['Acne','Allergy','Influenza','Common cold'],2,'Sudden high fever and body aches point to influenza (flu), not a cold.'],
+['“For months I’ve felt sad and empty. I’ve lost interest in my hobbies and I sleep badly.”',['Influenza','Asthma','Migraine','Depression'],3,'Long-lasting sadness and loss of interest are key signs of depression. Talking to a doctor helps.'],
+['“I can’t smell or taste anything, and I have a dry cough and a fever. My test came back positive.”',['COVID-19','Eczema','Acne','Migraine'],0,'Loss of smell and taste became a well-known symptom of COVID-19.'],
+['“Every spring my eyes get itchy and watery, and I sneeze all the time when there’s pollen in the air.”',['Influenza','Allergy','Chickenpox','Depression'],1,'A reaction to pollen at a certain time of year is a typical allergy.'],
+['“I’m fifteen and I have red spots and blackheads on my forehead and chin. It’s worse before exams.”',['Eczema','Chickenpox','Acne','Allergy'],2,'Spots and blackheads on the face are typical of acne, which is very common in teenagers.'],
+['“I have dry, red patches inside my elbows. They itch badly, especially at night.”',['Acne','Chickenpox','Asthma','Eczema'],3,'Dry, itchy patches in skin folds point to eczema.']])}
+
+/* 3 GAPS */
+function ex3(){const Q=[['Antibiotics only kill ___, they are useless against viruses.','bacteria'],['She had a high ___ of 39°C and could not stop shivering.','fever'],['He isn’t allergic to milk; he has lactose ___, so dairy upsets his stomach.','intolerance'],['Colds and flu are caused by ___, so antibiotics won’t help.','viruses'],['After the wasp sting there was painful ___ around his eye.','swelling'],['I got my flu ___ at the pharmacy yesterday. It only took five minutes.','shot'],['Anxiety and eating ___ can affect young people, and talking to someone really helps.','disorders'],['Scientists hope to ___ polio completely within the next few years.','eradicate'],['When about 95% of people are vaccinated, ___ protects those who can’t have the vaccine.','herd immunity'],['Some vaccines contain a ___, which teaches the body to fight the real disease.','weakened virus'],['Chickenpox is highly ___: one child can infect the whole class.','contagious'],['“___” is an everyday word for tiny things, such as bacteria and viruses, that make us ill.','germs']];
+ const bank=sh([...Q.map(x=>x[1]),'infectious','symptom','cure']);let F=Array(12).fill(null),sel=null,chk=0,hint=0;S[3]={s:0,d:0};upd();
+ const draw=()=>{const used=F.filter(Boolean);
+  $('#c').innerHTML=`<div class="bank">`+bank.map(w=>`<button class="chip ${used.includes(w)?'used':''}" onclick="cur.chip('${w}')">${w}</button>`).join('')+`</div>`+Q.map(([s,a],k)=>`<div class="q"><b>${k+1}.</b> `+s.replace('___',`<span class="gap ${sel==k?'sel':''} ${chk&&F[k]?(F[k]==a?'ok':'no'):''}" onclick="cur.gap(${k})">${F[k]||(hint?a[0]+'…':'&nbsp;')}</span>`)+'</div>').join('')+`<button class="btn" onclick="cur.check()">Check Answers</button><button class="btn l" onclick="cur.hint()">💡 Show Hint</button><button class="btn b" onclick="cur.show()">Show Correct Answers</button><button class="btn p" onclick="go(3)">🔄 Restart</button>`+fin(3)};
+ cur={chip(w){if(F.includes(w))return;const k=sel!=null?sel:F.findIndex(x=>!x);if(k<0)return;F[k]=w;sel=null;chk=0;draw()},gap(k){if(F[k]){F[k]=null;chk=0}sel=k;draw()},hint(){hint=1;draw()},
+  check(){chk=1;const c=Q.filter((q,k)=>F[k]==q[1]).length;S[3].s=c*10;if(F.every(Boolean))S[3].d=1;if(c==12)boom();upd();draw()},show(){F=Q.map(q=>q[1]);chk=1;S[3].d=1;upd();draw()}};draw()}
+
+/* 4 MYTH OR FACT */
+function ex4(){const o=['✅ FACT','❌ MYTH'];mcq(4,[
+['Antibiotics kill bacteria, but they do not work against viruses.',o,0,'Colds and flu are caused by viruses, so antibiotics will not help you recover.'],
+['You can catch a cold simply by going outside with wet hair.',o,1,'Colds are caused by viruses that pass from person to person, not by the cold or wet hair.'],
+['An allergy involves the immune system, but a food intolerance does not.',o,0,'An allergy can be dangerous. An intolerance usually causes stomach problems but not an immune reaction.'],
+['Some vaccines contain a weakened virus that trains the body to fight the real one.',o,0,'The weakened virus cannot make you seriously ill, but your body learns how to defend itself.'],
+['Acne is caused by dirty skin, so you should scrub your face as hard as possible.',o,1,'Acne comes from blocked pores and hormones. Scrubbing hard can make your skin worse.'],
+['Herd immunity helps to protect people who cannot be vaccinated.',o,0,'When most people are immune, the disease has little chance to spread to those who are not.'],
+['Smallpox is a disease that has been eradicated worldwide.',o,0,'Thanks to a global vaccination programme, smallpox was declared eradicated in 1980.'],
+['Eczema is contagious, so you can catch it by touching someone’s skin.',o,1,'Eczema is not an infection. It is a skin condition that cannot spread from person to person.']])}
+
+/* 5 CORRECT WORD */
+function ex5(){mcq(5,[
+['Antibiotics are used to treat infections caused by ___.',['viruses','bacteria','allergies','disorders'],1,'Bacteria are living cells that antibiotics can kill. Viruses need different treatment.'],
+['Colds and flu are both caused by ___, so antibiotics don’t help.',['bacteria','germs only','viruses','intolerances'],2,'Viruses are much smaller than bacteria and invade your cells.'],
+['Peanuts can cause a life-threatening ___ in some people.',['intolerance','allergy','swelling','shot'],1,'A serious reaction of the immune system is an allergy, not an intolerance.'],
+['My stomach hurts when I drink milk, but it isn’t dangerous. I have lactose ___.',['allergy','intolerance','fever','migraine'],1,'An intolerance causes discomfort, but your immune system is not involved.'],
+['Which illness usually starts suddenly with a high fever and body aches?',['The common cold','Acne','The flu','Eczema'],2,'Flu is generally more severe and sudden than a common cold.'],
+['Malaria is spread by mosquitoes. It is infectious, but it is not ___ from person to person.',['contagious','infectious','weakened','allergic'],0,'Contagious means spread by close contact. Infectious diseases can also spread through insects, water or food.'],
+['Washing your hands often helps to ___ the spread of germs.',['eradicate','prevent','swell','cure'],1,'Prevent means to stop something from happening. Eradicate means to destroy completely.'],
+['Smallpox was completely ___ in 1980. It no longer exists in nature.',['prevented','eradicated','weakened','kept at bay'],1,'Eradicate means to remove something completely, forever.'],
+['Dry, red, itchy patches on the elbows and knees are typical of ___.',['acne','eczema','asthma','chickenpox'],1,'Acne affects pores and causes spots. Eczema causes dry, itchy skin.'],
+['After he fell off his bike, there was a lot of ___ around his ankle.',['fever','swelling','disorder','immunity'],1,'Swelling is when a part of the body gets bigger because of injury or infection. A fever is a high body temperature.']])}
+
+/* 6 CONVERSATIONS */
+const DL=[{t:'🩺 At the doctor’s',b:['fever','intolerance','swelling','bacteria','contagious','prevent'],a:['fever','intolerance','swelling','bacteria','contagious','prevent'],l:[['Doctor','What seems to be the problem?'],['Patient','I’ve had a high {0} since Monday, and a terrible headache.'],['Doctor','Do you have any allergies?'],['Patient','No allergies, but I have a lactose {1}, so dairy upsets my stomach.'],['Doctor','I see. There’s some {2} in your throat glands, and the test shows {3}, so I’ll prescribe antibiotics.'],['Patient','Is it {4}? I live with my little brother.'],['Doctor','Yes. Wash your hands often and sleep in separate rooms to {5} it from spreading.']]},
+{t:'🤧 Two friends',b:['fever','germs','viruses','on alert against','keep at bay','acne'],a:['fever','germs','viruses','on alert against','keep at bay','acne'],l:[['Mia','You look terrible. Are you coming down with something?'],['Leo','I think I’ve caught a cold. My nose is blocked and I’ve got a slight {0}.'],['Mia','Don’t give me your {1}! I have exams next week.'],['Leo','Don’t worry, I’m staying home. It’s only a cold, caused by {2}, so antibiotics won’t help.'],['Mia','I’m always {3} winter bugs at this time of year.'],['Leo','My gran says garlic tea and sleep can {4} most infections.'],['Mia','Ha! Well, my {5} has finally cleared up since I changed my face wash, so something is going right.']]},
+{t:'💉 Vaccinations',b:['shot','weakened virus','herd immunity','eradicate','disorders'],a:['shot','weakened virus','herd immunity','eradicate','disorders'],l:[['Ana','Have you had your flu {0} yet?'],['Tom','Not yet. Does it really work? I’m worried I’ll get ill from it.'],['Ana','No, some vaccines contain a {1}, so you can’t catch the real disease from them.'],['Tom','And what exactly is {2}?'],['Ana','It’s when enough people are vaccinated to stop a disease spreading. It protects people with immune {4}, who can’t be vaccinated.'],['Tom','Wow. Has any disease completely disappeared?'],['Ana','Yes! Vaccination helped to {3} smallpox completely.']]}];
+function ex6(){let V={},chk=0;S[6]={s:0,d:0};upd();
+ const sel=(di,n)=>{const d=DL[di],k=di+'_'+n,v=V[k]||'';return `<select class="${chk&&v?(v==d.a[n]?'ok':'no'):''}" onchange="cur.set('${k}',this.value)"><option value="">…</option>${d.b.map(w=>`<option ${w==v?'selected':''}>${w}</option>`).join('')}</select>`};
+ const draw=()=>{$('#c').innerHTML=DL.map((d,di)=>`<h3>${d.t}</h3>`+d.l.map(([w,t])=>`<div class="line"><b>${w}:</b> `+t.replace(/\{(\d)\}/g,(_,n)=>sel(di,+n))+'</div>').join('')).join('')+`<button class="btn" onclick="cur.check()">Check Answers</button><button class="btn b" onclick="cur.show()">Show Correct Answers</button><button class="btn p" onclick="go(6)">🔄 Restart</button><p id="msg"></p>`+fin(6)};
+ cur={set(k,v){V[k]=v;chk=0},check(){let c=0,all=1;DL.forEach((d,di)=>d.a.forEach((a,n)=>{const v=V[di+'_'+n];if(v==a)c++;if(!v)all=0}));chk=1;S[6].s=c*10;if(all)S[6].d=1;else $('#msg').textContent='';if(c==17)boom();upd();draw();if(!all)$('#msg').textContent='Some gaps are empty — fill them all to complete the exercise.'},
+  show(){DL.forEach((d,di)=>d.a.forEach((a,n)=>V[di+'_'+n]=a));chk=1;S[6].d=1;upd();draw()}};draw()}
+
+/* 7 CHALLENGE */
+function ex7(){mcq(7,[
+['Which word means “dry, red, itchy skin”?',['acne','eczema','allergy','asthma'],1,'Eczema is a skin condition. Acne causes spots.'],
+['Anxiety and depression are common mental health ___.',['shots','disorders','swellings','germs'],1,'A disorder is a medical condition that affects normal functioning.'],
+['Which expression means “to be careful and ready for a possible danger”?',['keep at bay','herd immunity','on alert against','weakened virus'],2,'“On alert against” + noun: doctors are on alert against new infections.'],
+['The nurse gave me a flu ___ in my arm.',['shot','shock','spot','cure'],0,'A shot is an informal word for an injection or vaccination.'],
+['Which illness is caused by a coronavirus?',['Chickenpox','COVID-19','Migraine','Eczema'],1,'COVID-19 is the disease caused by the coronavirus SARS-CoV-2.'],
+['What does “keep at bay” mean?',['to cure completely','to stop something harmful from coming close','to invite','to ignore'],1,'You can keep a disease at bay with a healthy lifestyle and vaccines.'],
+['A contagious disease is one that ___.',['only affects the skin','spreads easily from person to person','cannot be treated','only affects children'],1,'Contagious illnesses, like chickenpox, spread through contact.'],
+['Chickenpox typically causes ___.',['a bad stomach','an itchy rash with blisters','breathing problems','a broken bone'],1,'The rash and itchy blisters are the most recognisable symptom.'],
+['Herd immunity happens when ___.',['one person is ill','most people in a community are protected','a doctor visits','a virus becomes stronger'],1,'When many people are immune, the disease struggles to spread.'],
+['To “eradicate” a disease means to ___.',['destroy it completely','treat it at home','catch it','prevent a few cases'],0,'Eradicate: remove totally. Smallpox is the best example.'],
+['An allergy is a reaction of the ___ system.',['digestive','immune','nervous','respiratory'],1,'In an allergy the immune system reacts to something harmless.'],
+['Vaccines often contain a ___ that teaches the body to fight the real thing.',['weakened virus','fever','swelling','intolerance'],0,'The weakened virus is safe but trains your immune system.'],
+['Asthma mainly affects your ___.',['skin','breathing','stomach','memory'],1,'Asthma narrows the airways in the lungs.'],
+['Which word means tiny things that cause illness, such as bacteria and viruses?',['germs','shots','disorders','symptoms'],0,'“Germs” is the everyday word for harmful micro-organisms.'],
+['Washing your hands helps to ___ illness.',['eradicate','prevent','swell','weaken'],1,'Prevent means to stop something from happening in the first place.']],{seq:1})}
+
+/* 8 REAL LIFE */
+function ex8(){const R=[['Your friend has been feeling unwell for several days. They have a fever, a cough and feel extremely tired. Write a short message suggesting what they should do.','Hi Alex, I’m so sorry you’re feeling rough. A fever and a cough for several days could be the flu, so please see a doctor. Stay in bed, drink lots of water and avoid other people because you might be contagious. Tell me if you need anything from the pharmacy!',['fever','influenza','contagious','germs']],
+['Your cousin doesn’t want to get a vaccine because she thinks it isn’t necessary. Write a message explaining why it matters.','Hi Sam, I understand your worries, but a shot only takes a few minutes and helps to prevent serious illness. Many people can’t be vaccinated, so herd immunity protects them. Vaccines are safe: some contain a weakened virus that trains your body to fight the real disease.',['shot','prevent','herd immunity','weakened virus']],
+['You are in a restaurant. You have a lactose intolerance, not an allergy. Explain this to the waiter and ask about a dish.','Excuse me, I have a lactose intolerance. It’s not an allergy, so it isn’t dangerous, but dairy makes me ill. Could you tell me whether this dish contains milk or cream?',['intolerance','allergy','swelling']],
+['Your younger brother is embarrassed about his acne. Write something kind and helpful to say.','Hey, don’t worry about your acne. Lots of teenagers have it and it usually improves. Don’t squeeze the spots, wash your face gently, and if it gets worse, ask a pharmacist or doctor for advice to keep it at bay.',['acne','bacteria','prevent','keep at bay']],
+['You have chickenpox. Write a short email to your manager explaining that you cannot come to work.','Dear Ms Brown, I’m afraid I can’t come to work this week. My doctor says I have chickenpox, which is highly contagious, so I must stay at home to avoid spreading germs. I still have a fever but I’ll keep you updated. Kind regards, Kate',['chickenpox','contagious','germs','fever']]];
+ const T={},V=[];S[8]={s:0,d:0};upd();
+ const draw=()=>{$('#c').innerHTML=R.map(([s,a,w],k)=>`<div class="q"><p><b>${k+1}.</b> ${s}</p><textarea placeholder="Write your answer here…" oninput="cur.t(${k},this.value)">${T[k]||''}</textarea><button class="btn b" onclick="cur.s(${k})">${V[k]?'Hide Sample Answer':'Show Sample Answer'}</button>`+(V[k]?`<div class="exp">📝 <b>Model answer:</b> ${a}<br>🔑 <b>Useful vocabulary:</b> ${w.join(' · ')}</div>`:'')+'</div>').join('')+`<button class="btn p" onclick="go(8)">🔄 Restart</button>`+(S[8].d?`<div class="exp">🎉 <b>Well done!</b> You finished all the situations. <button class="btn p" onclick="go(9)">See my results →</button></div>`:'')};
+ cur={t(k,v){T[k]=v},s(k){V[k]=!V[k];if(V.filter(Boolean).length==5&&!S[8].d){S[8].d=1;boom();upd()}draw()}};draw()}
+
+/* wallpaper */
+(function(){const c='stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"';
+const svg=`<svg xmlns="http://www.w3.org/2000/svg" width="260" height="260" viewBox="0 0 260 260"><rect width="260" height="260" fill="#fdf3ea"/><g fill="none" ${c} opacity=".75">
+<g transform="translate(40 40) rotate(-35)"><rect x="-18" y="-8" width="36" height="16" rx="8" fill="#fff" stroke="#f29bbb"/><path d="M0-8v16" stroke="#f29bbb"/></g>
+<path d="M120 22h12v12h12v12h-12v12h-12V46h-12V34h12z" fill="#bfead7" stroke="#6fcfa6"/>
+<path d="M205 50c-10-18-30-4-18 10l18 16 18-16c12-14-8-28-18-10z" fill="#ffd0de" stroke="#f29bbb"/>
+<g transform="translate(40 130) rotate(40)"><rect x="-4" y="-26" width="8" height="40" rx="4" fill="#fff" stroke="#8fc3ee"/><circle cy="18" r="8" fill="#ffd0de" stroke="#8fc3ee"/></g>
+<g transform="translate(130 115)"><circle r="12" fill="#e6dcfb" stroke="#a894e6"/><path d="M0-12v-7M0 12v7M-12 0h-7M12 0h7M-8-8l-5-5M8 8l5 5M8-8l5-5M-8 8l-5 5" stroke="#a894e6"/></g>
+<g transform="translate(215 130) rotate(-30)"><rect x="-26" y="-9" width="52" height="18" rx="6" fill="#fff6d8" stroke="#e6c25a"/><path d="M-8-9v18M8-9v18" stroke="#e6c25a"/></g>
+<g transform="translate(35 215)"><rect x="-12" y="-6" width="24" height="26" rx="5" fill="#c5e1f9" stroke="#8fc3ee"/><rect x="-8" y="-16" width="16" height="10" rx="3" fill="#fff" stroke="#8fc3ee"/><path d="M-4 6h8M0 2v8" stroke="#fff"/></g>
+<g transform="translate(125 210) rotate(25)"><path d="M-22 0h34" stroke="#f29bbb"/><rect x="12" y="-5" width="14" height="10" rx="2" fill="#fff" stroke="#f29bbb"/><path d="M-22-6v12" stroke="#f29bbb"/></g>
+<g transform="translate(210 215)"><rect x="-18" y="-13" width="36" height="26" rx="6" fill="#ffd0de" stroke="#f29bbb"/><path d="M-5 0h10M0-5v10" stroke="#fff"/></g>
+<circle cx="85" cy="85" r="3" fill="#bfead7" stroke="none"/><circle cx="170" cy="175" r="3" fill="#d9cdf7" stroke="none"/><circle cx="85" cy="170" r="3" fill="#ffd0de" stroke="none"/></g></svg>`;
+document.body.style.backgroundImage=`url("data:image/svg+xml,${encodeURIComponent(svg)}")`})();
+go(0);
+</script></body></html>
